@@ -1,0 +1,2 @@
+rootProject.name = 'ShiftSchedulerApp'
+include ':app'
